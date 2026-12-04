@@ -94,6 +94,7 @@ Links and resources for academics
 ## Text Editors
 
 - [Overleaf](https://www.overleaf.com/) - LaTex based collaborative writing system.
+- [Bibby](https://trybibby.com/) - Online AI LaTeX editor for researchers: find and cite sources, write with an AI co-author, get AI paper review, and collaborate in real time. Free to start.
 - [Marktext](https://marktext.app/)
 - [Joplin](https://joplinapp.org/)
 - [Notable](https://github.com/notable/notable)
